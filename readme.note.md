@@ -1,5 +1,7 @@
 Q1> what is AI() ?
-=> AI is basically that technology to perforMe a task that typically required human intelligence 
+
+
+=> AI is basically that technology to performe a task that typically required human intelligence 
    ex: [1] Pattern Recognization
        Let's say : 1 --> 1 
                    2 --> 4
@@ -27,6 +29,7 @@ Q1> what is AI() ?
  ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
  Q3> what is DL[Deep Learning] ?
+ 
           Dl - Deep Learning is the subset/ sub domain of ML, the deep learning is that 
           subdomain we create Nural network. these network inspried by human brains.
 
